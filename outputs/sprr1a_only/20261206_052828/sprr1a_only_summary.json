@@ -1,0 +1,59 @@
+{
+  "input": "E:\\Bioinformatics_Course\\02_Grant_Ideation\\Krt8_ADI_Sensitivity\\code\\scRNAseq-egfp-krt8-adi\\data\\processed\\adata_tulane_normalized_labeled.h5ad",
+  "threshold": 1.0,
+  "n_sprr1a_pos": 1258,
+  "reference_resolution": 0.17,
+  "n_reference_cells": 3851,
+  "results": [
+    {
+      "resolution": 0.1,
+      "n_clusters": 4,
+      "n_enriched_clusters": 0,
+      "jaccard_best": 0.0,
+      "jaccard_enriched": 0.0
+    },
+    {
+      "resolution": 0.15,
+      "n_clusters": 5,
+      "n_enriched_clusters": 1,
+      "jaccard_best": 0.9771902540176257,
+      "jaccard_enriched": 0.9771902540176257
+    },
+    {
+      "resolution": 0.2,
+      "n_clusters": 6,
+      "n_enriched_clusters": 1,
+      "jaccard_best": 0.9080432172869147,
+      "jaccard_enriched": 0.9080432172869147
+    },
+    {
+      "resolution": 0.25,
+      "n_clusters": 6,
+      "n_enriched_clusters": 1,
+      "jaccard_best": 0.9794026776519053,
+      "jaccard_enriched": 0.9794026776519053
+    },
+    {
+      "resolution": 0.3,
+      "n_clusters": 6,
+      "n_enriched_clusters": 1,
+      "jaccard_best": 0.9149496885481553,
+      "jaccard_enriched": 0.9149496885481553
+    },
+    {
+      "resolution": 0.4,
+      "n_clusters": 8,
+      "n_enriched_clusters": 1,
+      "jaccard_best": 0.9001183431952663,
+      "jaccard_enriched": 0.9001183431952663
+    },
+    {
+      "resolution": 0.5,
+      "n_clusters": 11,
+      "n_enriched_clusters": 1,
+      "jaccard_best": 0.9118490205446728,
+      "jaccard_enriched": 0.9118490205446728
+    }
+  ],
+  "timestamp": "20261206_052828"
+}

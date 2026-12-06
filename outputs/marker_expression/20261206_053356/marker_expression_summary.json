@@ -1,0 +1,553 @@
+{
+  "input": "E:\\Bioinformatics_Course\\02_Grant_Ideation\\Krt8_ADI_Sensitivity\\code\\scRNAseq-egfp-krt8-adi\\data\\processed\\adata_tulane_normalized_labeled.h5ad",
+  "markers": [
+    "Krt8",
+    "Krt18",
+    "Sprr1a"
+  ],
+  "reference_resolution": 0.17,
+  "reference_cluster": "2",
+  "results": [
+    {
+      "resolution": 0.15,
+      "group": "reference_cluster",
+      "marker": "Krt8",
+      "n_cells": 3851,
+      "mean_expression": 1.6507518291473389,
+      "median_expression": 2.084092855453491,
+      "pct_positive_1.0": 0.6047779797455206,
+      "pct_positive_2.0": 0.5211633341989094
+    },
+    {
+      "resolution": 0.15,
+      "group": "reference_cluster",
+      "marker": "Krt18",
+      "n_cells": 3851,
+      "mean_expression": 2.1733076572418213,
+      "median_expression": 2.6309242248535156,
+      "pct_positive_1.0": 0.7177356530771228,
+      "pct_positive_2.0": 0.6738509478057647
+    },
+    {
+      "resolution": 0.15,
+      "group": "reference_cluster",
+      "marker": "Sprr1a",
+      "n_cells": 3851,
+      "mean_expression": 0.6344184875488281,
+      "median_expression": 0.0,
+      "pct_positive_1.0": 0.20903661386652816,
+      "pct_positive_2.0": 0.1680083095299922
+    },
+    {
+      "resolution": 0.15,
+      "group": "best_cluster_res0.15",
+      "marker": "Krt8",
+      "n_cells": 3777,
+      "mean_expression": 1.6664986610412598,
+      "median_expression": 2.099651575088501,
+      "pct_positive_1.0": 0.6108022239872914,
+      "pct_positive_2.0": 0.5263436589886153
+    },
+    {
+      "resolution": 0.15,
+      "group": "best_cluster_res0.15",
+      "marker": "Krt18",
+      "n_cells": 3777,
+      "mean_expression": 2.1949355602264404,
+      "median_expression": 2.6478302478790283,
+      "pct_positive_1.0": 0.7246491924808048,
+      "pct_positive_2.0": 0.680169446650781
+    },
+    {
+      "resolution": 0.15,
+      "group": "best_cluster_res0.15",
+      "marker": "Sprr1a",
+      "n_cells": 3777,
+      "mean_expression": 0.639954149723053,
+      "median_expression": 0.0,
+      "pct_positive_1.0": 0.21127879269261318,
+      "pct_positive_2.0": 0.1691818903891978
+    },
+    {
+      "resolution": 0.15,
+      "group": "other_cells",
+      "marker": "Krt8",
+      "n_cells": 28701,
+      "mean_expression": 0.6931902766227722,
+      "median_expression": 0.0,
+      "pct_positive_1.0": 0.2923243092575172,
+      "pct_positive_2.0": 0.21647329361346296
+    },
+    {
+      "resolution": 0.15,
+      "group": "other_cells",
+      "marker": "Krt18",
+      "n_cells": 28701,
+      "mean_expression": 0.7039230465888977,
+      "median_expression": 0.0,
+      "pct_positive_1.0": 0.29169715340928887,
+      "pct_positive_2.0": 0.2276227309152991
+    },
+    {
+      "resolution": 0.15,
+      "group": "other_cells",
+      "marker": "Sprr1a",
+      "n_cells": 28701,
+      "mean_expression": 0.03832203149795532,
+      "median_expression": 0.0,
+      "pct_positive_1.0": 0.015713738197275357,
+      "pct_positive_2.0": 0.0096163896728337
+    },
+    {
+      "resolution": 0.2,
+      "group": "reference_cluster",
+      "marker": "Krt8",
+      "n_cells": 3851,
+      "mean_expression": 1.6507518291473389,
+      "median_expression": 2.084092855453491,
+      "pct_positive_1.0": 0.6047779797455206,
+      "pct_positive_2.0": 0.5211633341989094
+    },
+    {
+      "resolution": 0.2,
+      "group": "reference_cluster",
+      "marker": "Krt18",
+      "n_cells": 3851,
+      "mean_expression": 2.1733076572418213,
+      "median_expression": 2.6309242248535156,
+      "pct_positive_1.0": 0.7177356530771228,
+      "pct_positive_2.0": 0.6738509478057647
+    },
+    {
+      "resolution": 0.2,
+      "group": "reference_cluster",
+      "marker": "Sprr1a",
+      "n_cells": 3851,
+      "mean_expression": 0.6344184875488281,
+      "median_expression": 0.0,
+      "pct_positive_1.0": 0.20903661386652816,
+      "pct_positive_2.0": 0.1680083095299922
+    },
+    {
+      "resolution": 0.2,
+      "group": "best_cluster_res0.2",
+      "marker": "Krt8",
+      "n_cells": 4096,
+      "mean_expression": 1.650251865386963,
+      "median_expression": 2.079792022705078,
+      "pct_positive_1.0": 0.60693359375,
+      "pct_positive_2.0": 0.520263671875
+    },
+    {
+      "resolution": 0.2,
+      "group": "best_cluster_res0.2",
+      "marker": "Krt18",
+      "n_cells": 4096,
+      "mean_expression": 2.1657309532165527,
+      "median_expression": 2.6012439727783203,
+      "pct_positive_1.0": 0.720703125,
+      "pct_positive_2.0": 0.672607421875
+    },
+    {
+      "resolution": 0.2,
+      "group": "best_cluster_res0.2",
+      "marker": "Sprr1a",
+      "n_cells": 4096,
+      "mean_expression": 0.5995289087295532,
+      "median_expression": 0.0,
+      "pct_positive_1.0": 0.198486328125,
+      "pct_positive_2.0": 0.159423828125
+    },
+    {
+      "resolution": 0.2,
+      "group": "other_cells",
+      "marker": "Krt8",
+      "n_cells": 28394,
+      "mean_expression": 0.6843498349189758,
+      "median_expression": 0.0,
+      "pct_positive_1.0": 0.28918081284778474,
+      "pct_positive_2.0": 0.2138127773473269
+    },
+    {
+      "resolution": 0.2,
+      "group": "other_cells",
+      "marker": "Krt18",
+      "n_cells": 28394,
+      "mean_expression": 0.6919952034950256,
+      "median_expression": 0.0,
+      "pct_positive_1.0": 0.28756075227160666,
+      "pct_positive_2.0": 0.22381489046981756
+    },
+    {
+      "resolution": 0.2,
+      "group": "other_cells",
+      "marker": "Sprr1a",
+      "n_cells": 28394,
+      "mean_expression": 0.037081822752952576,
+      "median_expression": 0.0,
+      "pct_positive_1.0": 0.015249700640980489,
+      "pct_positive_2.0": 0.009192082834401634
+    },
+    {
+      "resolution": 0.25,
+      "group": "reference_cluster",
+      "marker": "Krt8",
+      "n_cells": 3851,
+      "mean_expression": 1.6507518291473389,
+      "median_expression": 2.084092855453491,
+      "pct_positive_1.0": 0.6047779797455206,
+      "pct_positive_2.0": 0.5211633341989094
+    },
+    {
+      "resolution": 0.25,
+      "group": "reference_cluster",
+      "marker": "Krt18",
+      "n_cells": 3851,
+      "mean_expression": 2.1733076572418213,
+      "median_expression": 2.6309242248535156,
+      "pct_positive_1.0": 0.7177356530771228,
+      "pct_positive_2.0": 0.6738509478057647
+    },
+    {
+      "resolution": 0.25,
+      "group": "reference_cluster",
+      "marker": "Sprr1a",
+      "n_cells": 3851,
+      "mean_expression": 0.6344184875488281,
+      "median_expression": 0.0,
+      "pct_positive_1.0": 0.20903661386652816,
+      "pct_positive_2.0": 0.1680083095299922
+    },
+    {
+      "resolution": 0.25,
+      "group": "best_cluster_res0.25",
+      "marker": "Krt8",
+      "n_cells": 3837,
+      "mean_expression": 1.6530787944793701,
+      "median_expression": 2.0884180068969727,
+      "pct_positive_1.0": 0.6059421422986708,
+      "pct_positive_2.0": 0.5215011727912432
+    },
+    {
+      "resolution": 0.25,
+      "group": "best_cluster_res0.25",
+      "marker": "Krt18",
+      "n_cells": 3837,
+      "mean_expression": 2.1848440170288086,
+      "median_expression": 2.6400606632232666,
+      "pct_positive_1.0": 0.7211363044044826,
+      "pct_positive_2.0": 0.6770914777169664
+    },
+    {
+      "resolution": 0.25,
+      "group": "best_cluster_res0.25",
+      "marker": "Sprr1a",
+      "n_cells": 3837,
+      "mean_expression": 0.6382421255111694,
+      "median_expression": 0.0,
+      "pct_positive_1.0": 0.2108418034923117,
+      "pct_positive_2.0": 0.16836069846234036
+    },
+    {
+      "resolution": 0.25,
+      "group": "other_cells",
+      "marker": "Krt8",
+      "n_cells": 28675,
+      "mean_expression": 0.6928700804710388,
+      "median_expression": 0.0,
+      "pct_positive_1.0": 0.292205754141238,
+      "pct_positive_2.0": 0.2163905841325196
+    },
+    {
+      "resolution": 0.25,
+      "group": "other_cells",
+      "marker": "Krt18",
+      "n_cells": 28675,
+      "mean_expression": 0.7028211951255798,
+      "median_expression": 0.0,
+      "pct_positive_1.0": 0.29136878814298167,
+      "pct_positive_2.0": 0.22730601569311246
+    },
+    {
+      "resolution": 0.25,
+      "group": "other_cells",
+      "marker": "Sprr1a",
+      "n_cells": 28675,
+      "mean_expression": 0.038137901574373245,
+      "median_expression": 0.0,
+      "pct_positive_1.0": 0.015588491717523975,
+      "pct_positive_2.0": 0.00962510897994769
+    },
+    {
+      "resolution": 0.3,
+      "group": "reference_cluster",
+      "marker": "Krt8",
+      "n_cells": 3851,
+      "mean_expression": 1.6507518291473389,
+      "median_expression": 2.084092855453491,
+      "pct_positive_1.0": 0.6047779797455206,
+      "pct_positive_2.0": 0.5211633341989094
+    },
+    {
+      "resolution": 0.3,
+      "group": "reference_cluster",
+      "marker": "Krt18",
+      "n_cells": 3851,
+      "mean_expression": 2.1733076572418213,
+      "median_expression": 2.6309242248535156,
+      "pct_positive_1.0": 0.7177356530771228,
+      "pct_positive_2.0": 0.6738509478057647
+    },
+    {
+      "resolution": 0.3,
+      "group": "reference_cluster",
+      "marker": "Sprr1a",
+      "n_cells": 3851,
+      "mean_expression": 0.6344184875488281,
+      "median_expression": 0.0,
+      "pct_positive_1.0": 0.20903661386652816,
+      "pct_positive_2.0": 0.1680083095299922
+    },
+    {
+      "resolution": 0.3,
+      "group": "best_cluster_res0.3",
+      "marker": "Krt8",
+      "n_cells": 4142,
+      "mean_expression": 1.6409329175949097,
+      "median_expression": 2.0723719596862793,
+      "pct_positive_1.0": 0.6035731530661517,
+      "pct_positive_2.0": 0.5176243360695316
+    },
+    {
+      "resolution": 0.3,
+      "group": "best_cluster_res0.3",
+      "marker": "Krt18",
+      "n_cells": 4142,
+      "mean_expression": 2.1563308238983154,
+      "median_expression": 2.5986485481262207,
+      "pct_positive_1.0": 0.7175277643650411,
+      "pct_positive_2.0": 0.6699661999034283
+    },
+    {
+      "resolution": 0.3,
+      "group": "best_cluster_res0.3",
+      "marker": "Sprr1a",
+      "n_cells": 4142,
+      "mean_expression": 0.6033387780189514,
+      "median_expression": 0.0,
+      "pct_positive_1.0": 0.1994205697730565,
+      "pct_positive_2.0": 0.16055045871559634
+    },
+    {
+      "resolution": 0.3,
+      "group": "other_cells",
+      "marker": "Krt8",
+      "n_cells": 28385,
+      "mean_expression": 0.6844888925552368,
+      "median_expression": 0.0,
+      "pct_positive_1.0": 0.2892372732076801,
+      "pct_positive_2.0": 0.21381011097410604
+    },
+    {
+      "resolution": 0.3,
+      "group": "other_cells",
+      "marker": "Krt18",
+      "n_cells": 28385,
+      "mean_expression": 0.6913336515426636,
+      "median_expression": 0.0,
+      "pct_positive_1.0": 0.28737008983618106,
+      "pct_positive_2.0": 0.22360401620574247
+    },
+    {
+      "resolution": 0.3,
+      "group": "other_cells",
+      "marker": "Sprr1a",
+      "n_cells": 28385,
+      "mean_expression": 0.03681328147649765,
+      "median_expression": 0.0,
+      "pct_positive_1.0": 0.015148846221595914,
+      "pct_positive_2.0": 0.009089307732957548
+    },
+    {
+      "resolution": 0.4,
+      "group": "reference_cluster",
+      "marker": "Krt8",
+      "n_cells": 3851,
+      "mean_expression": 1.6507518291473389,
+      "median_expression": 2.084092855453491,
+      "pct_positive_1.0": 0.6047779797455206,
+      "pct_positive_2.0": 0.5211633341989094
+    },
+    {
+      "resolution": 0.4,
+      "group": "reference_cluster",
+      "marker": "Krt18",
+      "n_cells": 3851,
+      "mean_expression": 2.1733076572418213,
+      "median_expression": 2.6309242248535156,
+      "pct_positive_1.0": 0.7177356530771228,
+      "pct_positive_2.0": 0.6738509478057647
+    },
+    {
+      "resolution": 0.4,
+      "group": "reference_cluster",
+      "marker": "Sprr1a",
+      "n_cells": 3851,
+      "mean_expression": 0.6344184875488281,
+      "median_expression": 0.0,
+      "pct_positive_1.0": 0.20903661386652816,
+      "pct_positive_2.0": 0.1680083095299922
+    },
+    {
+      "resolution": 0.4,
+      "group": "best_cluster_res0.4",
+      "marker": "Krt8",
+      "n_cells": 4177,
+      "mean_expression": 1.6329925060272217,
+      "median_expression": 2.055659532546997,
+      "pct_positive_1.0": 0.6016279626526215,
+      "pct_positive_2.0": 0.5144840794828824
+    },
+    {
+      "resolution": 0.4,
+      "group": "best_cluster_res0.4",
+      "marker": "Krt18",
+      "n_cells": 4177,
+      "mean_expression": 2.145702600479126,
+      "median_expression": 2.584367513656616,
+      "pct_positive_1.0": 0.7148671295187934,
+      "pct_positive_2.0": 0.6665070624850371
+    },
+    {
+      "resolution": 0.4,
+      "group": "best_cluster_res0.4",
+      "marker": "Sprr1a",
+      "n_cells": 4177,
+      "mean_expression": 0.5944876074790955,
+      "median_expression": 0.0,
+      "pct_positive_1.0": 0.19727076849413455,
+      "pct_positive_2.0": 0.15776873354081877
+    },
+    {
+      "resolution": 0.4,
+      "group": "other_cells",
+      "marker": "Krt8",
+      "n_cells": 28334,
+      "mean_expression": 0.6840854287147522,
+      "median_expression": 0.0,
+      "pct_positive_1.0": 0.28901672901814074,
+      "pct_positive_2.0": 0.2137714406719842
+    },
+    {
+      "resolution": 0.4,
+      "group": "other_cells",
+      "marker": "Krt18",
+      "n_cells": 28334,
+      "mean_expression": 0.6906379461288452,
+      "median_expression": 0.0,
+      "pct_positive_1.0": 0.2871108915084351,
+      "pct_positive_2.0": 0.22340650808216278
+    },
+    {
+      "resolution": 0.4,
+      "group": "other_cells",
+      "marker": "Sprr1a",
+      "n_cells": 28334,
+      "mean_expression": 0.036767713725566864,
+      "median_expression": 0.0,
+      "pct_positive_1.0": 0.015070233641561376,
+      "pct_positive_2.0": 0.009140961389143784
+    },
+    {
+      "resolution": 0.5,
+      "group": "reference_cluster",
+      "marker": "Krt8",
+      "n_cells": 3851,
+      "mean_expression": 1.6507518291473389,
+      "median_expression": 2.084092855453491,
+      "pct_positive_1.0": 0.6047779797455206,
+      "pct_positive_2.0": 0.5211633341989094
+    },
+    {
+      "resolution": 0.5,
+      "group": "reference_cluster",
+      "marker": "Krt18",
+      "n_cells": 3851,
+      "mean_expression": 2.1733076572418213,
+      "median_expression": 2.6309242248535156,
+      "pct_positive_1.0": 0.7177356530771228,
+      "pct_positive_2.0": 0.6738509478057647
+    },
+    {
+      "resolution": 0.5,
+      "group": "reference_cluster",
+      "marker": "Sprr1a",
+      "n_cells": 3851,
+      "mean_expression": 0.6344184875488281,
+      "median_expression": 0.0,
+      "pct_positive_1.0": 0.20903661386652816,
+      "pct_positive_2.0": 0.1680083095299922
+    },
+    {
+      "resolution": 0.5,
+      "group": "best_cluster_res0.5",
+      "marker": "Krt8",
+      "n_cells": 4152,
+      "mean_expression": 1.6424914598464966,
+      "median_expression": 2.073080062866211,
+      "pct_positive_1.0": 0.6038053949903661,
+      "pct_positive_2.0": 0.5178227360308285
+    },
+    {
+      "resolution": 0.5,
+      "group": "best_cluster_res0.5",
+      "marker": "Krt18",
+      "n_cells": 4152,
+      "mean_expression": 2.15437388420105,
+      "median_expression": 2.5969221591949463,
+      "pct_positive_1.0": 0.7165221579961464,
+      "pct_positive_2.0": 0.6695568400770713
+    },
+    {
+      "resolution": 0.5,
+      "group": "best_cluster_res0.5",
+      "marker": "Sprr1a",
+      "n_cells": 4152,
+      "mean_expression": 0.6034427285194397,
+      "median_expression": 0.0,
+      "pct_positive_1.0": 0.19966281310211947,
+      "pct_positive_2.0": 0.16016377649325625
+    },
+    {
+      "resolution": 0.5,
+      "group": "other_cells",
+      "marker": "Krt8",
+      "n_cells": 28373,
+      "mean_expression": 0.6842182278633118,
+      "median_expression": 0.0,
+      "pct_positive_1.0": 0.28918337856412785,
+      "pct_positive_2.0": 0.21375956014520847
+    },
+    {
+      "resolution": 0.5,
+      "group": "other_cells",
+      "marker": "Krt18",
+      "n_cells": 28373,
+      "mean_expression": 0.6911014318466187,
+      "median_expression": 0.0,
+      "pct_positive_1.0": 0.2873506502660981,
+      "pct_positive_2.0": 0.22352236280971347
+    },
+    {
+      "resolution": 0.5,
+      "group": "other_cells",
+      "marker": "Sprr1a",
+      "n_cells": 28373,
+      "mean_expression": 0.03660101071000099,
+      "median_expression": 0.0,
+      "pct_positive_1.0": 0.015049518908821767,
+      "pct_positive_2.0": 0.009093151940224862
+    }
+  ],
+  "timestamp": "20261206_053356"
+}

@@ -1,0 +1,51 @@
+{
+  "input": "E:\\Bioinformatics_Course\\02_Grant_Ideation\\Krt8_ADI_Sensitivity\\code\\scRNAseq-egfp-krt8-adi\\data\\processed\\adata_tulane_normalized_labeled.h5ad",
+  "markers_present": [
+    "Krt8",
+    "Krt18",
+    "Krt7",
+    "Krt19",
+    "Sprr1a",
+    "Areg",
+    "Hbegf",
+    "Tnfrsf12a",
+    "Itgb6",
+    "Cldn18",
+    "Cldn4",
+    "Cryab",
+    "Cdkn1a"
+  ],
+  "threshold": 1.0,
+  "strategies": {
+    "any_marker": 27159,
+    "two_or_more_markers": 18936,
+    "mean_score": 4253
+  },
+  "pairwise_jaccard": [
+    {
+      "strategy_A": "any_marker",
+      "strategy_B": "two_or_more_markers",
+      "jaccard": 0.6972274384182039,
+      "intersection": 18936,
+      "union": 27159
+    },
+    {
+      "strategy_A": "any_marker",
+      "strategy_B": "mean_score",
+      "jaccard": 0.1565963400714312,
+      "intersection": 4253,
+      "union": 27159
+    },
+    {
+      "strategy_A": "two_or_more_markers",
+      "strategy_B": "mean_score",
+      "jaccard": 0.22459864807773552,
+      "intersection": 4253,
+      "union": 18936
+    }
+  ],
+  "n_ambiguous": 22906,
+  "n_all_positive": 4253,
+  "n_all_negative": 5400,
+  "timestamp": "20261206_045837"
+}

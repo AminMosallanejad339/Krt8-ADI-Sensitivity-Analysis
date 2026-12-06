@@ -1,0 +1,194 @@
+{
+  "input": "E:\\Bioinformatics_Course\\02_Grant_Ideation\\Krt8_ADI_Sensitivity\\code\\scRNAseq-egfp-krt8-adi\\data\\processed\\adata_tulane_normalized_labeled.h5ad",
+  "thresholds": [
+    0.5,
+    1.0,
+    1.5,
+    2.0
+  ],
+  "results": [
+    {
+      "threshold": 0.5,
+      "strategy": "any",
+      "n_positive": 27167,
+      "fraction_positive": 0.8343929481863693
+    },
+    {
+      "threshold": 0.5,
+      "strategy": "two",
+      "n_positive": 18966,
+      "fraction_positive": 0.5825117479038054
+    },
+    {
+      "threshold": 0.5,
+      "strategy": "mean",
+      "n_positive": 11385,
+      "fraction_positive": 0.3496729015018889
+    },
+    {
+      "threshold": 1.0,
+      "strategy": "any",
+      "n_positive": 27159,
+      "fraction_positive": 0.8341472403943611
+    },
+    {
+      "threshold": 1.0,
+      "strategy": "two",
+      "n_positive": 18936,
+      "fraction_positive": 0.581590343683774
+    },
+    {
+      "threshold": 1.0,
+      "strategy": "mean",
+      "n_positive": 4253,
+      "fraction_positive": 0.13062440492644123
+    },
+    {
+      "threshold": 1.5,
+      "strategy": "any",
+      "n_positive": 26769,
+      "fraction_positive": 0.8221689855339538
+    },
+    {
+      "threshold": 1.5,
+      "strategy": "two",
+      "n_positive": 18291,
+      "fraction_positive": 0.5617801529531006
+    },
+    {
+      "threshold": 1.5,
+      "strategy": "mean",
+      "n_positive": 1824,
+      "fraction_positive": 0.05602137657790473
+    },
+    {
+      "threshold": 2.0,
+      "strategy": "any",
+      "n_positive": 24552,
+      "fraction_positive": 0.7540772136736387
+    },
+    {
+      "threshold": 2.0,
+      "strategy": "two",
+      "n_positive": 15224,
+      "fraction_positive": 0.4675819281918978
+    },
+    {
+      "threshold": 2.0,
+      "strategy": "mean",
+      "n_positive": 587,
+      "fraction_positive": 0.01802880923861298
+    }
+  ],
+  "pairwise": [
+    {
+      "strategy": "any",
+      "threshold_A": 0.5,
+      "threshold_B": 1.0,
+      "jaccard": 0.9997055250855817
+    },
+    {
+      "strategy": "two",
+      "threshold_A": 0.5,
+      "threshold_B": 1.0,
+      "jaccard": 0.9984182220816198
+    },
+    {
+      "strategy": "mean",
+      "threshold_A": 0.5,
+      "threshold_B": 1.0,
+      "jaccard": 0.3735617039964866
+    },
+    {
+      "strategy": "any",
+      "threshold_A": 0.5,
+      "threshold_B": 1.5,
+      "jaccard": 0.9853498730076932
+    },
+    {
+      "strategy": "two",
+      "threshold_A": 0.5,
+      "threshold_B": 1.5,
+      "jaccard": 0.9644099968364441
+    },
+    {
+      "strategy": "mean",
+      "threshold_A": 0.5,
+      "threshold_B": 1.5,
+      "jaccard": 0.16021080368906457
+    },
+    {
+      "strategy": "any",
+      "threshold_A": 0.5,
+      "threshold_B": 2.0,
+      "jaccard": 0.9037435123495418
+    },
+    {
+      "strategy": "two",
+      "threshold_A": 0.5,
+      "threshold_B": 2.0,
+      "jaccard": 0.8026995676473689
+    },
+    {
+      "strategy": "mean",
+      "threshold_A": 0.5,
+      "threshold_B": 2.0,
+      "jaccard": 0.0515590689503733
+    },
+    {
+      "strategy": "any",
+      "threshold_A": 1.0,
+      "threshold_B": 1.5,
+      "jaccard": 0.9856401192974704
+    },
+    {
+      "strategy": "two",
+      "threshold_A": 1.0,
+      "threshold_B": 1.5,
+      "jaccard": 0.9659378960709759
+    },
+    {
+      "strategy": "mean",
+      "threshold_A": 1.0,
+      "threshold_B": 1.5,
+      "jaccard": 0.4288737361862215
+    },
+    {
+      "strategy": "any",
+      "threshold_A": 1.0,
+      "threshold_B": 2.0,
+      "jaccard": 0.9040097205346294
+    },
+    {
+      "strategy": "two",
+      "threshold_A": 1.0,
+      "threshold_B": 2.0,
+      "jaccard": 0.80397127165188
+    },
+    {
+      "strategy": "mean",
+      "threshold_A": 1.0,
+      "threshold_B": 2.0,
+      "jaccard": 0.13802022102045614
+    },
+    {
+      "strategy": "any",
+      "threshold_A": 1.5,
+      "threshold_B": 2.0,
+      "jaccard": 0.9171803205200045
+    },
+    {
+      "strategy": "two",
+      "threshold_A": 1.5,
+      "threshold_B": 2.0,
+      "jaccard": 0.8323219069487726
+    },
+    {
+      "strategy": "mean",
+      "threshold_A": 1.5,
+      "threshold_B": 2.0,
+      "jaccard": 0.3218201754385965
+    }
+  ],
+  "timestamp": "20261206_052522"
+}

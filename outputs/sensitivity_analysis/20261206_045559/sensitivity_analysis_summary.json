@@ -1,0 +1,96 @@
+{
+  "input": "E:\\Bioinformatics_Course\\02_Grant_Ideation\\Krt8_ADI_Sensitivity\\code\\scRNAseq-egfp-krt8-adi\\data\\processed\\adata_tulane_normalized_labeled.h5ad",
+  "reference_resolution": 0.17,
+  "resolutions": [
+    0.1,
+    0.15,
+    0.2,
+    0.25,
+    0.3,
+    0.4,
+    0.5
+  ],
+  "n_cells_total": 32559,
+  "n_cells_krt8_adi_like": 27159,
+  "n_jobs": 10,
+  "timestamp": "20261206_045559",
+  "results": [
+    {
+      "resolution": 0.1,
+      "n_clusters": 4,
+      "best_cluster_id": "1",
+      "best_cluster_n_cells": 5640,
+      "best_cluster_fraction_adi": 0.8927304964539007,
+      "jaccard_ref_vs_best_cluster": 0.1813499495749892,
+      "n_enriched_clusters": 4,
+      "n_enriched_cells": 32559,
+      "jaccard_ref_vs_enriched": 0.8341472403943611
+    },
+    {
+      "resolution": 0.15,
+      "n_clusters": 5,
+      "best_cluster_id": "2",
+      "best_cluster_n_cells": 3800,
+      "best_cluster_fraction_adi": 0.9905263157894737,
+      "jaccard_ref_vs_best_cluster": 0.1384077955506527,
+      "n_enriched_clusters": 5,
+      "n_enriched_cells": 32559,
+      "jaccard_ref_vs_enriched": 0.8341472403943611
+    },
+    {
+      "resolution": 0.2,
+      "n_clusters": 6,
+      "best_cluster_id": "4",
+      "best_cluster_n_cells": 3859,
+      "best_cluster_fraction_adi": 0.9870432754599637,
+      "jaccard_ref_vs_best_cluster": 0.13999044433827043,
+      "n_enriched_clusters": 6,
+      "n_enriched_cells": 32559,
+      "jaccard_ref_vs_enriched": 0.8341472403943611
+    },
+    {
+      "resolution": 0.25,
+      "n_clusters": 6,
+      "best_cluster_id": "3",
+      "best_cluster_n_cells": 4188,
+      "best_cluster_fraction_adi": 0.9875835721107927,
+      "jaccard_ref_vs_best_cluster": 0.15199735401124545,
+      "n_enriched_clusters": 6,
+      "n_enriched_cells": 32559,
+      "jaccard_ref_vs_enriched": 0.8341472403943611
+    },
+    {
+      "resolution": 0.3,
+      "n_clusters": 6,
+      "best_cluster_id": "4",
+      "best_cluster_n_cells": 4737,
+      "best_cluster_fraction_adi": 0.9888114840616424,
+      "jaccard_ref_vs_best_cluster": 0.17212994267235043,
+      "n_enriched_clusters": 6,
+      "n_enriched_cells": 32559,
+      "jaccard_ref_vs_enriched": 0.8341472403943611
+    },
+    {
+      "resolution": 0.4,
+      "n_clusters": 7,
+      "best_cluster_id": "4",
+      "best_cluster_n_cells": 4219,
+      "best_cluster_fraction_adi": 0.988859919412183,
+      "jaccard_ref_vs_best_cluster": 0.15334852606042784,
+      "n_enriched_clusters": 7,
+      "n_enriched_cells": 32559,
+      "jaccard_ref_vs_enriched": 0.8341472403943611
+    },
+    {
+      "resolution": 0.5,
+      "n_clusters": 11,
+      "best_cluster_id": "3",
+      "best_cluster_n_cells": 4271,
+      "best_cluster_fraction_adi": 0.9868883165535004,
+      "jaccard_ref_vs_best_cluster": 0.15487782472900974,
+      "n_enriched_clusters": 11,
+      "n_enriched_cells": 32559,
+      "jaccard_ref_vs_enriched": 0.8341472403943611
+    }
+  ]
+}
