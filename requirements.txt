@@ -1,3 +1,4 @@
+# Python 3.10 (Conda environment: krt8-sensitivity)
 scanpy==1.11.5
 scipy==1.15.3
 anndata==0.11.4
